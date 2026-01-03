@@ -1,4 +1,4 @@
-# Overlays 
+## Overview 
 
 BARAS provides a large set of customizable overlays that can be managed from the **Overlays** tab in the UI. The overlays in BARAS have been designed according to three principles:
 
