@@ -75,3 +75,7 @@ Windows users can set global hotkeys in the application's setting's menu to togg
 <div align="center">
 <img width="737" height="478" alt="image" src="https://github.com/user-attachments/assets/ba4d0b83-1170-4254-9f62-0f624293fa14" />
 </div>
+
+## Profiles
+
+## Customization 
