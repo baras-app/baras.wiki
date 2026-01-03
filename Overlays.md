@@ -66,3 +66,12 @@ The **Rearrange Frames** button activates a special mode for the raid frames ove
 </div>
 
 **Rearrange mode is mutually exclusive with move mode** you cannot enter rearrange mode while in move mode and vice versa. This is to prevent the raid frames from being accidentally moved while the player is attempting to readjust positions. 
+
+
+### Hotkeys
+
+Windows users can set global hotkeys in the application's setting's menu to toggle any of these mode. Restart BARAS after setting your hotkeys.
+
+<div align="center">
+<img width="737" height="478" alt="image" src="https://github.com/user-attachments/assets/ba4d0b83-1170-4254-9f62-0f624293fa14" />
+</div>
