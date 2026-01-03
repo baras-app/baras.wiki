@@ -30,6 +30,8 @@ BARAS was born out of constant frustration while attempting `[StarParse's](https
 
 :warning: **Limited Built-in timers, challenges and phases**
 
+:warning: **Incomplete edge case handling, metrics** There are known issues with calculating shield absorption given, detecting specific boss encounter and certain fight specific mechanics. These will be addressed in coming updates
+
 :warning: **No MacOS support**
 
 :warning: **No PvP support** 
