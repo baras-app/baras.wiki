@@ -25,3 +25,13 @@ BARAS was born out of constant frustration while attempting `[StarParse's](https
 :heavy_check_mark: **Intuitive UI** - The UI responds instantly to all your commands is is laid out in an intuitive and easy to navigate manner. 
 
 :heavy_check_mark: **Active Development** - Baras is open source and under active development. Have a feature request? We can probably make it happen! 
+
+### Caveats 
+
+:warning: **Limited Built-in timers, challenges and phases**
+
+:warning: **No MacOS support**
+
+:warning: **No PvP support** 
+
+:warning: **Still In development**
