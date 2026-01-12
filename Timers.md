@@ -7,7 +7,7 @@ To evaluate timer and effect duration accuracy we look at two things
 2. Timer End: The difference between when the game event the timer is tracking occurs and when the timer ends
 
 
-## Timer Appearance
+### Timer Appearance
 
 The appearance of a timer is determined by
 
@@ -30,4 +30,4 @@ $$
 
 Where `alacrity` and `serverlag` are parameters that can be set by the application user. 
 
-# Triggers
+## Triggers
