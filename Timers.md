@@ -1,4 +1,4 @@
-# Timer Accuracy
+## Timer Accuracy
 
 To evaluate timer and effect duration accuracy we look at two things
 
