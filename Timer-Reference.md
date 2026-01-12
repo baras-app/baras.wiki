@@ -22,4 +22,4 @@ BARAS accounts for the timer appearance lag when the timer is render. This means
 
 
 
-## Triggers
+## Trigger Reference
