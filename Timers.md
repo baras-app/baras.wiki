@@ -1,4 +1,4 @@
-# Accuracy
+# Timer Accuracy
 
 To evaluate timer and effect duration accuracy we look at two things
 
@@ -30,3 +30,4 @@ $$
 
 Where `alacrity` and `serverlag` are parameters that can be set by the application user. 
 
+# Triggers
