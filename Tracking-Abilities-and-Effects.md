@@ -23,11 +23,24 @@ Ability Cast are automatically considered fixed duration since there is no corre
 
 **Target** - Filters the target of the effect/ability
 
+**Effects/Abilities** - the log id **OR** name of the ability. By default BARAS will attempt to resolve ability names to their id.
+
+**Refresh Abilities** - a list of abilities the when cast be the source player will refresh the duration of the effect 
+
+**Color** - the color the effect will appear as if no icon is selected and the color any alert text will appear. (Note raid frames do not display the icons and will always show the effect color) 
+
+**Icon** - Baras will by default resolve ability/effect ids to an associated icon.. It will also resolve english abilityt/effect names to an icon. However if the name is used to resolve a preview icon is not shown. You can override the icon with another by putting in a different id.
+
 * **Show Icon** - Toggles whether or not to display the ability icon if present. Otherwise defaults a square of the chosen color
 * **Duration Affected By Alacrity** - adjusts the ability duration based on the given alacrity/lag values. Abilities that tick and offensive cool downs are influenced by alacrity.
 * **Fixed Duration** - Ignore `RemoveEffect` events for this ability if it was triggered by an `ApplyEffect`. 
 * **Persist Past Death** - Do not remove the effect on player death 
 * **Track Outside Combat** - Do not remove effect on combat end 
+
+**Alert Text** text to send to alert overlay
+**Alert On** - When to alert. Either when the timer start or the timer expires.
+
+**Audio settings** - Settings for the audio. Same as timers.
 
 ### Triggers
 
