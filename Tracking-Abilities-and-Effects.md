@@ -42,23 +42,29 @@ Ability Cast are automatically considered fixed duration since there is no corre
 
 **Audio settings** - Settings for the audio. Same as timers.
 
-### Triggers
-
-### Filters 
-
-### Options 
-
 
 ## Display Targets
 
+### Effects A and B
+<img width="694" height="513" alt="image" src="https://github.com/user-attachments/assets/9b941821-0ed3-4999-aec0-d418852fe066" />
+
+Effects A and B are generic overlays for displaying specific effects. 
+
+The overlays have a variety of customization options. 
+
+**Prioritize Stacked Effects** - Shows the number of charges an ability has as the major number instead of timer when present
+
 ### Cooldowns
 
+The Cooldowns overlay is for tracking when abilities or procs come off cooldown. It has a couple unique optioins:
+
+**Display Source** - Display the source of the ability. This can help if attempting to track other player's cooldowns
+
+**Ready State** - How long the effect/ability should remain in a "ready" state after the duration has expired. This will show the effect with blue text displaying "Ready". If the ability/proc occurs again the timer will reset.
 
 ### DoT/Debuff Tracker 
 
-
-### Effects A and B
-
+The DOT/Debuff tracker displays entries by entity. 
 
 ## Effect Duration
 
