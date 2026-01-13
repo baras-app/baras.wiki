@@ -6,7 +6,7 @@ The entity roster is a powerful configuration object that lets you define boss e
 
 **Entities must be registered by log id** BARAS will only read the log ids. If an entity appears on multiple difficulties with different ids, all must be added for the entity to be recognized on all difficulties. 
 
-The Name of the entity doesn't have to match the in-game id. This can be a shorthand; e.g. Dread Master Bestia can be called Bestia. Once an entity is defined on the roster the name can be used as a selector for triggering timers, phases, and counters. 
+The Name of the entity doesn't have to match the in-game name. This can be a shorthand; e.g. Dread Master Bestia can be called Bestia. Once an entity is defined on the roster the name can be used as a selector for triggering timers, phases, and counters. BARAS will automatically resolve entity roster names to their corresponding IDs.
 
 **Is Boss** - Whether or not an entity should be counted towards Boss DPS 
 
